@@ -1,0 +1,22 @@
+GameProject {
+ ID "InsurgencyAdvancedFIAExtVeh"
+ GUID "F55AB69D0BB72069"
+ TITLE "Insurgency Advanced FIA Ext Veh"
+ Dependencies {
+  "52B0C39E793547A2" "6AD91AF2678D5971" "6AD905CC6963308E" "6AD8DB137AF79196" "6ACED5AE77AC4C6B" "6AC4E52062034736"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}
